@@ -1,0 +1,21 @@
+[general]
+name=Ochave Curvo
+description=Creates a 5-meter curved chamfer directly in QGIS for urban cadastre, cadastral mapping, and georeferenced lot design.
+version=1.0.0
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+author=Ing. MSc. Jorge Ayala Niño de Guzmán
+email=umayakuy@gmail.com
+category=Vector
+icon=icon.svg
+
+homepage=https://qgisbolivia.org/ochavecurvo/
+repository=https://github.com/umayakuy/OchaveCurvo
+tracker=https://github.com/umayakuy/OchaveCurvo/issues
+license=GPL-3.0-or-later
+
+about=Ochave Curvo was created as a practical response to a common need in urban cartographic work: the lack of a direct tool for generating curved chamfers inside QGIS. Designed for users working in urban cadastre, cadastral mapping, land parcel design, and georeferenced urban plans, this plugin automatically creates a curved chamfer with a fixed radius of 5 meters, reducing manual calculations, geometric adjustments, and dependence on external tools. Its purpose is to provide a simple, precise, and accessible solution for those who build urban information through cartography, strengthening QGIS as a free and open-source tool for municipal, cadastral, and urban technical workflows.
+changelog=Version 1.0.0: Initial release.
+tags=urban cadastre,cadastre,cadastral mapping,curved chamfer,urban planning,vector editing,georeferenced lots
+experimental=False
+deprecated=False
